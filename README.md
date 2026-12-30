@@ -3,7 +3,7 @@
 ## Project Overview
 A Data Science project that analyses wine chemical properties and builds machine learning models to predict wine quality.
 
-## Technologies
+Technologies
 - Python
 - Pandas and NumPy
 - Matplotlib and Seaborn
